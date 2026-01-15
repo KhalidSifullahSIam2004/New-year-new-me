@@ -1,0 +1,90 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.hero-section{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hero-section img{
+    width: 100%;
+}
+
+.header-info{
+    width: 525px;
+    padding-left: 1030px;
+    position: absolute;
+    text-align: right;
+
+}
+
+.header-info h1{
+    color: #151414;
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.header-info p{
+    color: #444343;
+    font-size: 1rem;
+    margin-bottom: 32px;
+}
+
+.header-info button{
+    font-size: 1rem;
+    color: #FFFFFF;
+    background-color: #F15B22;
+    border: none;
+    border-radius: 5px;
+    padding: 20px 30px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.header-info button:hover{
+    background-color: #cf511f;
+}
+
+.about-section{
+    margin: 130px 250px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 87px;
+}
+
+.failure{
+    padding-right: 23%;
+}
+
+.failure h2{
+    color: #151414;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.failure p{
+    color: #444343;
+    font-size: 1rem;
+}
+
+.failure ul{
+    list-style: none;
+    margin-left: -35px;
+}
+
+.failure li{
+    color: #444343;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
