@@ -88,3 +88,154 @@
     margin-bottom: 8px;
 }
 
+.plans-section{
+    display: grid;
+    justify-content: center;
+}
+
+.plans-section h2{
+    color: #151414;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.plans-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 86px;
+}
+
+.plan-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.plan-card h3{
+    color: #151414;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.plan-card p{
+    color: #737272;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 135px;
+}
+
+.positive-mindset-section {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin-bottom: 130px;
+}
+
+.positive-mindset-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        #F15B22FF,
+        #F15B2200
+    );
+    z-index: 1;
+}
+
+.positive-mindset-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.positive-mindset-section button {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 30px;
+    padding: 20px 36px;
+    background: white;
+    color: #F15B22;
+    border: none;
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.positive-mindset-section button:hover{
+    background-color: antiquewhite;
+    color: #ff4800;
+}
+
+footer{
+    display: flex;
+    gap: 130px;
+    justify-content: space-between;
+    padding: 130px 230px;
+    background-color: #151414;
+}
+
+.left-side h2{
+    color: #F8F8F8;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.left-side p{
+    color: #FFFFFF;
+    font-size: 1rem;
+    margin-bottom: 24px;
+}
+
+.left-side .contact{
+        color: #FFFFFF;
+    font-size: 1.25rem;
+    margin-bottom: 24px;
+}
+
+
+.social-img-icon{
+    margin-top: 50px;
+    display: flex;
+    gap: 24px;
+}
+
+.right-side h2{
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+.right-side input{
+    font-size: 1.15rem;
+    background-color: #151414;
+    color: #FFFFFF;
+    padding: 21px 158px 21px 21px;
+    border: 1px solid white;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.right-side button{
+    width: 171px;
+    color: #F15B22;
+    font-size: 1.5rem;
+    padding: 20px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.right-side button:hover{
+    background-color: antiquewhite;
+    color: #ff4901;
+}
