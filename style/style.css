@@ -239,3 +239,150 @@ footer{
     background-color: antiquewhite;
     color: #ff4901;
 }
+
+
+@media (max-width: 576px) {
+
+  .hero-section img{
+    height: 100vh;
+    object-fit: cover;
+  }
+
+  .header-info{
+    width: 90%;
+    position: absolute;
+    padding-left: 0;
+    right: 5%;
+    text-align: center;
+  }
+
+  .header-info h1{
+    font-size: 2.2rem;
+  }
+
+  .header-info p{
+    font-size: 0.9rem;
+  }
+
+  .header-info button{
+    padding: 14px 22px;
+    font-size: 0.9rem;
+  }
+
+  .about-section{
+    margin: 60px 20px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .failure h2{
+    font-size: 2rem;
+  }
+
+  .plans-container{
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .plan-card p{
+    margin-bottom: 40px;
+  }
+
+  .positive-mindset-section{
+    height: 220px;
+  }
+
+  footer{
+    padding: 60px 20px;
+    gap: 40px;
+  }
+
+  .left-side h2{
+    font-size: 2.2rem;
+  }
+
+  .right-side input{
+    width: 100%;
+    padding: 16px;
+  }
+
+  .right-side button{
+    width: 100%;
+    font-size: 1.2rem;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .header-info{
+    width: 90%;
+    padding-left: 0;
+    right: 5%;
+    text-align: center;
+  }
+
+  .header-info h1{
+    font-size: 3rem;
+  }
+
+  .about-section{
+    margin: 80px 60px;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .failure{
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .plans-container{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  footer{
+    flex-direction: column;
+    gap: 60px;
+    padding: 80px 60px;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .header-info{
+    width: 90%;
+    padding-left: 0;
+    right: 5%;
+    text-align: center;
+  }
+
+  .header-info h1{
+    font-size: 3rem;
+  }
+
+  .about-section{
+    margin: 80px 60px;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .failure{
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .plans-container{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  footer{
+    flex-direction: column;
+    gap: 60px;
+    padding: 80px 60px;
+  }
+
+}
